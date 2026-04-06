@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where ffmpeg:*)",
+      "Bash(G:/Qt/6.11.0/mingw_64/bin/qmake:*)",
+      "Bash(where g++)",
+      "Bash(\"G:/Qt/6.11.0/mingw_64/bin\"/..)",
+      "Bash(/g/Qt/Tools/mingw1310_64/bin/g++:*)",
+      "Bash(where pkg-config:*)",
+      "Bash(where mingw32-make:*)",
+      "Bash(where windeployqt:*)",
+      "Bash(/g/Qt/Tools/mingw1310_64/bin/mingw32-make:*)",
+      "Bash(G:/Qt/6.11.0/mingw_64/bin/windeployqt.exe:*)",
+      "Bash(G:/AA_GoodPlayProject/player/release/VideoPlayer.exe:*)",
+      "Bash(mingw32-make release:*)",
+      "Bash(windeployqt VideoPlayer.exe --release --no-translations)",
+      "Bash(where iscc:*)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Read(//c/Program Files/**)"
+    ]
+  }
+}
